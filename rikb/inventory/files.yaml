@@ -1,0 +1,17 @@
+revision: 0d75ebe20e13134e75ece0a4784719c29e78cf8d
+total: 7
+root_landmarks:
+  - LICENSE
+  - README.md
+  - main.tf
+file_groups:
+  - extension: .yaml
+    count: 1
+    kind: YAML
+  - extension: .md
+    count: 1
+    kind: Markdown
+  - extension: .tf
+    count: 1
+    kind: Terraform
+reproduce: git ls-tree -r --name-only <revision>
